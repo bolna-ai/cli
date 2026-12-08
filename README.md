@@ -135,7 +135,7 @@ alongside the inherited global ones.
 | `bolna doctor` | — | Config/keychain/network/API-key health checks |
 | `bolna docs search <query>` | — | Searches Bolna's public docs (no API key needed); `-q` prints bare paths |
 | `bolna docs fetch <page>` | — | Fetches and renders one docs page as Markdown |
-| `bolna migrate --from <platform>` | `migrate_preview` / `migrate_apply` | Moves agents from ElevenLabs, Vapi, LiveKit, or Pipecat to Bolna. Runs [`@bolna/migrate`](https://github.com/bolna-ai/migrate) via `npx` (needs Node 20+); all flags pass through, dry-run by default |
+| `bolna migrate --from <platform>` | `migrate_preview` / `migrate_apply` | Moves agents from ElevenLabs, Vapi, Retell, LiveKit, or Pipecat to Bolna. Runs [`@bolna/migrate`](https://github.com/bolna-ai/migrate) via `npx` (needs Node 20+); all flags pass through, dry-run by default |
 | `bolna completion [bash\|zsh\|fish\|powershell]` | — | Shell completions (via Cobra) |
 
 Every command supports `-o/--output table|json|csv` (`--json` is a shorthand
